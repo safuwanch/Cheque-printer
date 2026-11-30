@@ -1,0 +1,6 @@
+{
+  "name": "ChequeCraft — Precision Cheque Printing",
+  "description": "Customizable cheque printing workspace with millimeter-accurate layout editing, ADCB and multi-bank presets, and universal printer calibration including Canon imageCLASS MF645Cx.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
